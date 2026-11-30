@@ -2,6 +2,8 @@
 
 I build healthcare data tools and native macOS applications, with a focus on reliable data workflows, local search, and performance.
 
+**[Engineering case studies](https://mlow-io.github.io/case-studies/)**: measured before/after write-ups, with costs reported next to wins. Moving embeddings out of a hot SQLite table (2–3× faster metadata scans, ~10% slower vector loads), and why the fastest Swift task priority used 2.8× more energy per job.
+
 **Healthcare data**
 - [**Provider Data Workbench**](https://github.com/mlow-io/provider-data-workbench) · [live demo](https://mlow-io.github.io/provider-data-workbench/)
   Provider-directory review console (`Python · FastAPI · SQLite · React · TypeScript`). Corrections are scoped to one office and backed by the original source evidence; publishing an approved directory is a separate step from recording a decision, and incomplete deliveries are held instead of replacing the approved version.
