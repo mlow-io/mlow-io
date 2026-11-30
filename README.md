@@ -1,16 +1,28 @@
 ### Matthew Brooks — Nashville, TN
 
-Healthcare data, provider operations, and clinical reporting software focused on catching directory drift, reconciling mismatched public/payer feeds, and shipping audit-ready workflows.
+I build healthcare data tools and native macOS applications, with a focus on reliable data workflows, local search, and performance.
 
-**Healthcare Portfolio:**
-- [**Provider Data Workbench**](https://github.com/mlow-io/provider-data-workbench) · [**Live Interactive Demo**](https://mlow-io.github.io/provider-data-workbench/)
-  Full-stack provider-directory console (`Python · FastAPI · SQLite · React · TypeScript · shadcn/ui`) that holds incomplete roster deliveries before they create ghost networks, isolates directory visibility vs. active contracts, verifies CMS Luhn NPIs, and exports snapshot-pinned office/network rosters.
+**Healthcare data**
+- [**Provider Data Workbench**](https://github.com/mlow-io/provider-data-workbench) · [live demo](https://mlow-io.github.io/provider-data-workbench/)
+  Provider-directory review console (`Python · FastAPI · SQLite · React · TypeScript`). Corrections are scoped to one office and backed by the original source evidence; publishing an approved directory is a separate step from recording a decision, and incomplete deliveries are held instead of replacing the approved version.
 - [**Provider Network Intake**](https://github.com/mlow-io/provider-network-intake)
-  Zero-dependency Python & 7-tool MCP schema-adaptation library for messy healthcare rosters—separates one-time human/LLM schema review from deterministic offline replay (`~0.5s` / 10k rows), CMS Luhn NPI checks, and bounded FHIR Plan-Net / NPPES parsing.
-- [**Nashville Hospital Evidence Pack**](https://github.com/mlow-io/nashville-hospital-evidence)
-  Auditable five-hospital Middle Tennessee CMS reporting pack (`SQL · SQLite · Python · Excel`): tracks sparse historical CMS archives without deleting facilities, flags overlapping collection periods, and computes discharge-weighted Medicare Inpatient charges vs. actual payments.
-- [**Healthcare Ops KPI & QA Pack**](https://github.com/mlow-io/healthcare-ops-kpi-qa-pack)
-  Deterministic operations analytics pipeline with canonical SQL marts, live formula-tied Excel reconciliation, 15-scenario UAT matrix, and Streamlit cockpit.
+  Zero-dependency Python + MCP library for messy provider rosters. A person (or an AI agent, which can only propose) reviews an unfamiliar format once; the approved mapping then replays deterministically offline.
+- [**Nashville Hospital Evidence**](https://github.com/mlow-io/nashville-hospital-evidence)
+  SQL/Python/Excel analysis of public CMS data for five Nashville hospitals: sparse archive diffs, discharge-weighted 2024 Medicare inpatient charges vs. payments, and Medicare catchment with CMS suppression kept as unknown.
 
-Currently seeking healthcare data analyst, provider data operations, and applied health-tech engineering roles in Middle Tennessee.
+**macOS apps and local AI** (Swift, SwiftUI, Core ML/MLX, SQLite — works in progress)
+- [**Lodestone**](https://github.com/mlow-io/lodestone-flow-lab)
+  Native file finder and organizer: on-device meaning search, category suggestions you review, and journaled moves with undo.
+- [**Photo Organizer (Swift)**](https://github.com/mlow-io/photo-organizer-swift) · [Python prototype](https://github.com/mlow-io/photo-organizer)
+  Local photo engine with SigLIP2 embeddings, clustering and copy-only organization. Decoding each image once cut per-image time about 23% on a fixed benchmark; the prototype's [case study](https://github.com/mlow-io/photo-organizer/blob/main/CASE_STUDY.md) covers moving embeddings out of the hot SQLite table.
+- [**Mac Energy Monitor**](https://github.com/mlow-io/mac-energy-monitor)
+  Per-process CPU-energy recording and chip power estimates, with a CLI and a native record/compare app.
+- [**Personal File Intelligence Kit**](https://github.com/mlow-io/personal-file-intelligence)
+  Headless engine that lets AI agents search and organize files safely: immutable selections, reviewed proposals, journaled execution, verified undo, no delete path.
+
+**Developer tools**
+- [**ChatGPT Export Parser**](https://github.com/mlow-io/chatgpt-export-parser): dependency-free library/CLI that merges overlapping ChatGPT exports into one SQLite archive.
+- [**Agent Handoff Skills**](https://github.com/mlow-io/agent-handoff-skills): recover and hand off local Codex, Claude Code and Antigravity sessions.
+
+Seeking healthcare data, provider data operations, and software engineering roles in Middle Tennessee.
 📬 matthewbrooks128@outlook.com
